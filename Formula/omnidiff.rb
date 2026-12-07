@@ -16,24 +16,24 @@
 
 # The Homebrew formula for the tap at github.com/ivankovic/homebrew-omnidiff, as a template:
 # scripts/render_homebrew_formula.py fills the version and the checksums from a release's
-# SHA256SUMS.txt, and release.yml pushes the result to the tap. `https://github.com/ivankovic/omnidiff/releases/download/v0.6.0` is the release's
+# SHA256SUMS.txt, and release.yml pushes the result to the tap. `https://github.com/ivankovic/omnidiff/releases/download/v0.7.0` is the release's
 # download URL, or a local directory when scripts/brew_e2e.py installs a build that is not released. The installed binary is the same
 # attested release asset every other route ships, so `brew install` takes seconds instead of the
 # ten-minute grammar-and-LTO compile a build-from-source formula would run on every machine.
 class Omnidiff < Formula
   desc "Fast, robust, accurate content-aware diffing"
   homepage "https://github.com/ivankovic/omnidiff"
-  version "0.6.0"
+  version "0.7.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/ivankovic/omnidiff/releases/download/v0.6.0/omnidiff-aarch64-apple-darwin.tar.gz"
-      sha256 "2c3f5191747fac6749e2cf6a41b2936b22ddc6a1446dbb1fe16f3c884b62b227"
+      url "https://github.com/ivankovic/omnidiff/releases/download/v0.7.0/omnidiff-aarch64-apple-darwin.tar.gz"
+      sha256 "5296c17a82afd08e97bccd6cc1ce5bc1e04b6cda5581f3ddc038b29e51cdc6d9"
     end
     on_intel do
-      url "https://github.com/ivankovic/omnidiff/releases/download/v0.6.0/omnidiff-x86_64-apple-darwin.tar.gz"
-      sha256 "b951a5a693f2abe0ea1c203bc8ffacb16304c3b9f8fe7326ceb938a608fd3c7e"
+      url "https://github.com/ivankovic/omnidiff/releases/download/v0.7.0/omnidiff-x86_64-apple-darwin.tar.gz"
+      sha256 "a6d4860622f34518bda5f1e9c21a766a74b2b275ffcc4226382e6f710679121f"
     end
   end
 
@@ -41,12 +41,12 @@ class Omnidiff < Formula
   # glibc, or none.
   on_linux do
     on_arm do
-      url "https://github.com/ivankovic/omnidiff/releases/download/v0.6.0/omnidiff-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e79f0ca0149e1c263fd3fb98db71e9af343b9e97cc63d1d5dec36f52b6b9a67f"
+      url "https://github.com/ivankovic/omnidiff/releases/download/v0.7.0/omnidiff-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3b5390ccfb198623220e3765fed3ef38e2779a7687501e0dec2e8c6d1cce6a5c"
     end
     on_intel do
-      url "https://github.com/ivankovic/omnidiff/releases/download/v0.6.0/omnidiff-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f3829260e4a3be38c5cdd26421a83ce099bb2723ee89efc4baea22124243e27d"
+      url "https://github.com/ivankovic/omnidiff/releases/download/v0.7.0/omnidiff-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5eb2b1d570a3a05c7057944af2a423bdc423319a46fb34f147a22b39bb085b28"
     end
   end
 
